@@ -1,0 +1,18 @@
+username,password,role,fullname,studentID,program
+student1,1234,Student,Ana Santos,2023-00001,BSIT
+student2,1234,Student,Mark Cruz,2023-00002,BSCS
+admin,admin123,Admin,System Admin,0000,ADMIN1234,neil eros,BSIT,1st Year,erosgod1,1234,Student
+123123,123123,Instructor,Arnel Tapil,1234,BSIT
+123124,123123,Instructor,123123,123123,
+gahika,gahika,Instructor,gahika,gahika,
+awaw,awaw,Instructor,awaw,awaw,N/A
+ggg,ggg,Instructor,ggg,ggg,N/A
+1112,1112,Student,1112,1112,BSIT
+fafa,fafa,Instructor,fafa,fafa,N/A
+vava,vava,Student,vava,vava,BSCS
+1,1,Student,1,1,BSIT
+2,2,Instructor,2,2,N/A
+3,3,Admin,3,3,N/A
+a,a,Student,a,a,BSIT
+b,b,Instructor,b,b,N/A
+c,c,Admin,c,c,N/A
